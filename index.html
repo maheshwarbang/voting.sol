@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoteChain - Decentralised Voting</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234f46e5'/><path d='M9 16l5 5 9-10' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/></svg>" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand">
+      <span class="logo">&#10003;</span>
+      <span>VoteChain</span>
+    </a>
+    <nav class="nav">
+      <a href="#/" data-route="home">Elections</a>
+      <a href="#/create" data-route="create">Create election</a>
+      <a href="#/how" data-route="how">How it works</a>
+    </nav>
+    <div id="wallet" class="wallet">
+      <button id="connectBtn" class="btn primary">Connect MetaMask</button>
+    </div>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <footer class="footer">
+    <p>VoteChain - one wallet, one vote. Every vote is a transaction on Ethereum.</p>
+  </footer>
+
+  <div id="toasts" class="toasts"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+  <script src="contract-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
